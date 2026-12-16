@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel/Splash",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "ben@rac3r4life.me",
+                "Name": "Ben Haube"
+            }
+        ],
+        "Category": "",
+        "Description": "Fedora KDE Plasma splash screen",
+        "Id": "plasma-fedora-splash-cyan",
+        "License": "GPLv2+",
+        "Name": "Fedora Splash - Cyan",
+        "Website": "https://github.com/benhaube"
+    }
+}
