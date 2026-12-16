@@ -9,7 +9,7 @@
         ],
         "Category": "",
         "Description": "Fedora KDE Plasma splash screen",
-        "Id": "plasma.fedora.splash",
+        "Id": "plasma-fedora-splash",
         "License": "GPLv2+",
         "Name": "Fedora Splash",
         "Website": "https://github.com/benhaube"
