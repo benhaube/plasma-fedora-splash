@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2014 Marco Martin <mart@kde.org>
+    SPDX-FileCopyrightText: 2014 Marco Martin <mart@kde.org>, 2026 Benjamin Haube <ben@rac3r4life.me>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -31,7 +31,6 @@ Rectangle {
 
         Image {
             id: logo
-            //match SDDM/lockscreen avatar positioning
             readonly property real size: Kirigami.Units.gridUnit * 8
 
             anchors.centerIn: parent
@@ -43,11 +42,9 @@ Rectangle {
             sourceSize.height: size
         }
 
-        // TODO: port to PlasmaComponents3.BusyIndicator
         Image {
             id: busyIndicator
-            //in the middle of the remaining space
-            y: parent.height - (parent.height - logo.y) / 2 - height/2
+            y: parent.height - (parent.height - logo.y) / 2 - height / 2
             anchors.horizontalCenter: parent.horizontalCenter
             asynchronous: true
             source: "images/busywidget.svgz"
@@ -57,12 +54,8 @@ Rectangle {
                 id: rotationAnimator
                 from: 0
                 to: 360
-                // Not using a standard duration value because we don't want the
-                // animation to spin faster or slower based on the user's animation
-                // scaling preferences; it doesn't make sense in this context
                 duration: 2000
                 loops: Animation.Infinite
-                // Don't want it to animate at all if the user has disabled animations
                 running: Kirigami.Units.longDuration > 1
             }
         }
