@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel/Splash",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "ben@rac3r4life.me",
+                "Name": "Ben Haube"
+            }
+        ],
+        "Category": "",
+        "Description": "Fedora KDE Plasma splash screen with the full cyan logo. Designed to look like the default Breeze splash screen.",
+        "Id": "plasma-fedora-splash-cyan-full",
+        "License": "GPLv2+",
+        "Name": "Fedora Splash - Cyan Full",
+        "Website": "https://github.com/benhaube"
+    }
+}
