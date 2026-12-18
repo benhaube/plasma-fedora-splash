@@ -13,6 +13,8 @@ To install the splash screen for a single user, download the latest version from
 
 The splash screens are also located in the [KDE Store](https://store.kde.org/p/2384541). The latest release can be downloaded directly from the web browser, or by searching "Fedora Splash" in System Settings. Go to **System Settings** &rarr; **Colors & Themes** &rarr; **Splash Screen** &rarr; **Get New**, then search "Fedora Splash".
 
+*The [Fedora](https://fedoraproject.org) logos are trademarked by RedHat Inc. and are licensed under the [CC-BY-SA 4.0](https://gitlab.com/fedora/design/team/logos/fedora-project-logos/-/blob/main/LICENSE) license.*
+
 ## Development 
 
 ### Capture Screenshot
