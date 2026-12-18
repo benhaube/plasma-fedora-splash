@@ -7,13 +7,13 @@
 
 This is a Fedora-themed splash screen for KDE Plasma 6 that is based on the default Breeze splash screen. There are four variants, including two with the standard Fedora logo in white and cyan and two with the full Fedora logo in white and cyan.
 
+*The [Fedora](https://fedoraproject.org) logos are trademarked by RedHat Inc. and are licensed under the [CC-BY-SA 4.0](https://gitlab.com/fedora/design/team/logos/fedora-project-logos/-/blob/main/LICENSE) license.*
+
 ## Install
 
 To install the splash screen for a single user, download the latest version from [Releases](https://github.com/benhaube/plasma-fedora-splash/releases/), then extract the tarball's contents into the `~/.local/share/plasma/look-and-feel/` directory. To install the splash screen for every user on the system, download the latest release then extract the tarball into the `/usr/share/plasma/look-and-feel` directory. 
 
 The splash screens are also located in the [KDE Store](https://store.kde.org/p/2384541). The latest release can be downloaded directly from the web browser, or by searching "Fedora Splash" in System Settings. Go to **System Settings** &rarr; **Colors & Themes** &rarr; **Splash Screen** &rarr; **Get New**, then search "Fedora Splash".
-
-*The [Fedora](https://fedoraproject.org) logos are trademarked by RedHat Inc. and are licensed under the [CC-BY-SA 4.0](https://gitlab.com/fedora/design/team/logos/fedora-project-logos/-/blob/main/LICENSE) license.*
 
 ## Development 
 
