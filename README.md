@@ -11,6 +11,8 @@ This is a Fedora-themed splash screen for KDE Plasma 6 that is based on the defa
 
 To install the splash screen for a single user, download the latest version from [Releases](https://github.com/benhaube/plasma-fedora-splash/releases/), then extract the tarball's contents into the `~/.local/share/plasma/look-and-feel/` directory. To install the splash screen for every user on the system, download the latest release then extract the tarball into the `/usr/share/plasma/look-and-feel` directory. 
 
+The splash screens are also located in the [KDE Store](https://store.kde.org/p/2384541). The latest release can be downloaded directly from the web browser, and can also be found by searching "Fedora Splash" in System Settings. Go to **System Settings** &rarr; **Colors & Themes** &rarr; **Splash Screen** &rarr; **Get New**, then search "Fedora Splash".
+
 ## Development 
 
 ### Capture Screenshot
@@ -18,7 +20,7 @@ To install the splash screen for a single user, download the latest version from
 1. To capture a screenshot of the splash screen, run the splash and `spectacle` from the terminal inside your Plasma session:
    
     ``` bash
-    ksplashqml plasma-fedora-splash --test & spectacle --background --nonotify --current --delay 2500 --output /tmp/splash-full.png
+    ksplashqml plasma-fedora-splash --test & spectacle --background --nonotify --current --delay 2500 --output /tmp/splash.png
     ```
 
     **Tip:** *If the capture happens too early or after the splash closes, adjust `--delay` between `2000` and `3500` ms.*
@@ -26,7 +28,7 @@ To install the splash screen for a single user, download the latest version from
 2. Use the `magick` command to resize the screenshot to `300x169` then move it to `contents/previews/splash.png`:
    
     ``` bash
-    magick /tmp/splash-full.png -resize 300x169 plasma-fedora-splash/contents/previews/splash.png
+    magick /tmp/splash.png -resize 300x169 plasma-fedora-splash/contents/previews/splash.png
     ```
 
     **Optional:** *For sharper rendering on HiDPI screens, `600x338` works as well.*
