@@ -8,7 +8,7 @@
             }
         ],
         "Category": "",
-        "Description": "Fedora KDE Plasma splash screen",
+        "Description": "Fedora KDE Plasma splash screen with a white logo. Designed to look like the default Breeze splash screen.",
         "Id": "plasma-fedora-splash",
         "License": "GPLv2+",
         "Name": "Fedora Splash",
