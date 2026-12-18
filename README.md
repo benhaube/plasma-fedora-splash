@@ -11,7 +11,7 @@ This is a Fedora-themed splash screen for KDE Plasma 6 that is based on the defa
 
 To install the splash screen for a single user, download the latest version from [Releases](https://github.com/benhaube/plasma-fedora-splash/releases/), then extract the tarball's contents into the `~/.local/share/plasma/look-and-feel/` directory. To install the splash screen for every user on the system, download the latest release then extract the tarball into the `/usr/share/plasma/look-and-feel` directory. 
 
-The splash screens are also located in the [KDE Store](https://store.kde.org/p/2384541). The latest release can be downloaded directly from the web browser, and can also be found by searching "Fedora Splash" in System Settings. Go to **System Settings** &rarr; **Colors & Themes** &rarr; **Splash Screen** &rarr; **Get New**, then search "Fedora Splash".
+The splash screens are also located in the [KDE Store](https://store.kde.org/p/2384541). The latest release can be downloaded directly from the web browser, or by searching "Fedora Splash" in System Settings. Go to **System Settings** &rarr; **Colors & Themes** &rarr; **Splash Screen** &rarr; **Get New**, then search "Fedora Splash".
 
 ## Development 
 
