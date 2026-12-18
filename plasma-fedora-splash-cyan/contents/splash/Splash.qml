@@ -69,7 +69,7 @@ Rectangle {
             Text {
                 color: "#eff0f1"
                 anchors.verticalCenter: parent.verticalCenter
-                text: i18ndc("plasma_lookandfeel_org.kde.lookandfeel", "This is the first text the user sees while starting in the splash screen, should be translated as something short, is a form that can be seen on a product. Plasma is the project name so shouldn't be translated.", "Plasma Desktop by KDE\nFedora by Fedora Project SIG")
+                text: i18ndc("plasma_lookandfeel_org.kde.lookandfeel", "This is the first text the user sees while starting in the splash screen, should be translated as something short, is a form that can be seen on a product. Plasma is the project name so shouldn't be translated.", "Plasma Desktop made by KDE\nFedora made by Fedora Project SIG")
                 Accessible.name: text
                 Accessible.role: Accessible.StaticText
                 textFormat: Text.PlainText
