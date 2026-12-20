@@ -30,6 +30,34 @@ The splash screens are also located in the [KDE Store](https://store.kde.org/p/2
 
 ## Development 
 
+### Clone Repo
+
+**HTTP:**
+
+``` bash
+git clone https://github.com/benhaube/plasma-fedora-splash.git
+cd plasma-fedora-splash
+```
+
+**SSH:**
+
+``` bash
+git clone git@github.com:benhaube/plasma-fedora-splash.git
+cd plasma-fedora-splash
+```
+
+### Qt Plugins for VSCode
+
+1. Install the [Qt plugins](https://marketplace.visualstudio.com/publishers/TheQtCompany) for VSCode/VSCodium to enable Qml language support:
+
+    Open the command palette, then enter the install commands: <kbd>⌃ Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>P</kbd>
+
+    ```
+    ext install TheQtCompany.qt-core
+    ext install TheQtCompany.qt-qml
+    ```
+
+
 ### Capture Screenshot
 
 1. To capture a screenshot of the splash screen, run the splash and `spectacle` from the terminal inside your Plasma session:
