@@ -78,10 +78,9 @@ cd plasma-fedora-splash
 
 ## Screenshots
 
-![Screenshot of Fedora Splash](.assets/splash.png)
-
-![Screenshot of Fedora Splash - Cyan](.assets/splash-cyan.png)
-
-![Screenshot of Fedora Splash - Full](.assets/splash-full.png)
-
-![Screenshot of Fedora Splash - Cyan Full](.assets/splash-cyan-full.png)
+<p align="center">
+    <img alt="Screenshot of Plasma Fedora Splash" src=".assets/splash.png" width="49%">&emsp;<img alt="Screenshot of Plasma Fedora Splash - Cyan" src=".assets/splash-cyan.png" width=49%>
+</p>
+<p align="center">
+    <img alt="Screenshot of Plasma Fedora Splash - Full" src=".assets/splash-full.png" width="49%">&emsp;<img alt="Screenshot of Plasma Fedora Splash - Cyan Full" src=".assets/splash-cyan-full.png" width="49%">
+</p>
