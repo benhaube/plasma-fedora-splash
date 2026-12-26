@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Fedora Project full logo" src=".assets/fedora-full.png" width="300" height="300">
+  <img alt="Fedora Project full logo" src=".assets/fedora-gradient.png">
 </p>
 
 <p align="center">
